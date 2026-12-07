@@ -13,8 +13,9 @@
         
         <section>
             <form action="" method="get">
+                <!-- DADOS PESSOAIS -->
                 <fieldset>
-                    <!-- DADOS PESSOAIS -->
+                    
                      <legend>Dados Pessoais</legend>
                     <label for="userName">Nome</label>
                     <input type="text" name="userName" required>
@@ -46,7 +47,8 @@
 
                 
                 </fieldset>
-
+                
+                <!-- PERFIL -->
                 <fieldset> 
                     <legend>Perfil</legend>
 
@@ -58,6 +60,19 @@
 
                     <input type="radio" name="userGender" value="Prefiro não informar">
                     <label for="preferNotToSay">Prefiro não informar</label>
+                    <br>
+                    
+                    <label for="maritalStatus">Estado Civil</label>
+                    
+                    <select name="maritalStatus">
+                        <option value="notInformed">Selecione...</option>
+                        <option value="Solteiro">Solteiro</option>
+                        <option value="Casado">Casado</option>
+                        <option value="Divorciado">Divorciado</option>
+                        <option value="Viúvo">Viúvo</option>
+                        <option value="União Estável">União Estável</option>
+                    </select>
+
 
                 </fieldset>
 
@@ -66,6 +81,7 @@
             
                 
                 <br>
+                <!-- BUTÃO DE ENVIO -->
                 <button type="submit">Enviar</button>
             </form>   
             
